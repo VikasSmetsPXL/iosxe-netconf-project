@@ -1,0 +1,69 @@
+```xml
+<config>
+  <native xmlns="http://cisco.com/ns/yang/Cisco-IOS-XE-native">
+
+    <hostname>R1-NETCONF-AUTO</hostname>
+
+    <interface>
+
+      <GigabitEthernet>
+        <name>0/0/0</name>
+
+        <description>Configured via NETCONF</description>
+
+        <ip>
+          <address>
+            <primary>
+              <address>192.168.50.1</address>
+              <mask>255.255.255.0</mask>
+            </primary>
+          </address>
+        </ip>
+
+      </GigabitEthernet>
+
+      <GigabitEthernet>
+        <name>0/0/2</name>
+
+        <description>Second NETCONF Interface</description>
+
+        <ip>
+          <address>
+            <primary>
+              <address>192.168.60.1</address>
+              <mask>255.255.255.0</mask>
+            </primary>
+          </address>
+        </ip>
+
+      </GigabitEthernet>
+
+      <Loopback>
+        <name>100</name>
+
+        <ip>
+          <address>
+            <primary>
+              <address>10.100.100.1</address>
+              <mask>255.255.255.255</mask>
+            </primary>
+          </address>
+        </ip>
+
+      </Loopback>
+
+    </interface>
+
+    <router>
+      <ospf xmlns="http://cisco.com/ns/yang/Cisco-IOS-XE-ospf">
+
+        <id>1</id>
+
+        <router-id>1.1.1.1</router-id>
+
+      </ospf>
+    </router>
+
+  </native>
+</config>
+```
