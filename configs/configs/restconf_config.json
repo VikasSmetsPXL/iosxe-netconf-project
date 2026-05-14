@@ -1,0 +1,48 @@
+{
+  "Cisco-IOS-XE-native:native": {
+    "hostname": "R1-RESTCONF",
+
+    "interface": {
+      "GigabitEthernet": [
+        {
+          "name": "0/0/0",
+          "description": "RESTCONF Interface 1",
+          "ip": {
+            "address": {
+              "primary": {
+                "address": "192.168.70.1",
+                "mask": "255.255.255.0"
+              }
+            }
+          }
+        },
+        {
+          "name": "0/0/2",
+          "description": "RESTCONF Interface 2",
+          "ip": {
+            "address": {
+              "primary": {
+                "address": "192.168.80.1",
+                "mask": "255.255.255.0"
+              }
+            }
+          }
+        }
+      ],
+
+      "Loopback": [
+        {
+          "name": 200,
+          "ip": {
+            "address": {
+              "primary": {
+                "address": "10.200.200.1",
+                "mask": "255.255.255.255"
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}
